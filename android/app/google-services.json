@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "250473400446",
+    "project_id": "ranm-31a04",
+    "storage_bucket": "ranm-31a04.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250473400446:android:41a1352750842e77eab02f",
+        "android_client_info": {
+          "package_name": "com.example.untitled1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBa-wv7F6_mfCOp5FWzoTFpGKfgZNklTx8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
